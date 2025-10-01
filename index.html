@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yermix - Portafolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212; /* Negro ahumado */
+            color: #fff;
+        }
+        header {
+            background-color: #0d47a1; /* Azul rey */
+            padding: 15px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            color: #fff;
+        }
+        nav {
+            background-color: #0d47a1; /* Azul rey */
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #1565c0;
+        }
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #0d47a1;
+        }
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        .contact-form button {
+            background-color: #0d47a1;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background-color: #1565c0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Yermix</h1>
+    </header>
+    <nav>
+        <a href="#biografia">Biografía</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contactame">Contáctame</a>
+    </nav>
+
+    <!-- Sección de Biografía -->
+    <section id="biografia">
+        <div class="content">
+            <h2>Mi Biografía</h2>
+            <p>¡Hola! Soy Yermix, un joven de 18 años, estudiante de Análisis y Desarrollo de Software. Mi pasión por la programación comenzó a una edad temprana, y hoy en día me encuentro en el camino de convertir mis sueños en realidad. Me encanta crear soluciones tecnológicas innovadoras y mejorar la experiencia de los usuarios con el software que desarrollo. Estoy siempre buscando aprender nuevas tecnologías y mejorar mis habilidades cada día.</p>
+        </div>
+    </section>
+
+    <!-- Sección de Habilidades -->
+    <section id="habilidades">
+        <div class="content">
+            <h2>Mis Habilidades</h2>
+            <p>- Programación en Java, Python y C++</p>
+            <p>- Desarrollo web con HTML, CSS, JavaScript y React</p>
+            <p>- Manejo de bases de datos (MySQL, MongoDB)</p>
+            <p>- Conocimiento de algoritmos y estructuras de datos</p>
+            <p>- Uso de herramientas de control de versiones como Git</p>
+        </div>
+    </section>
+
+    <!-- Sección de Estudios -->
+    <section id="estudios">
+        <div class="content">
+            <h2>Mis Estudios</h2>
+            <p>- Actualmente estudiante de la carrera Análisis y Desarrollo de Software.</p>
+            <p>- Participación en diversos proyectos académicos relacionados con el desarrollo web y móvil.</p>
+            <p>- Cursos y talleres sobre tecnologías emergentes y programación avanzada.</p>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos -->
+    <section id="proyectos">
+        <div class="content">
+            <h2>Proyectos</h2>
+            <p>Aquí algunos de mis proyectos más destacados:</p>
+            <ul>
+                <li><strong>Gestor de Tareas</strong>: Una aplicación web para gestionar tareas diarias con opciones de agregar, editar y eliminar.</li>
+                <li><strong>Portafolio Personal</strong>: Una página web interactiva para mostrar mis habilidades y proyectos.</li>
+                <li><strong>Aplicación Móvil</strong>: Una app para la gestión de presupuesto personal, disponible en Android.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contactame">
+        <div class="content">
+            <h2>Contáctame</h2>
+            <form action="mailto:jusaedso21@gmail.com" method="post" enctype="text/plain" class="contact-form">
+                <input type="text" name="name" placeholder="Tu nombre" required>
+                <input type="email" name="email" placeholder="Tu correo electrónico" required>
+                <textarea name="message" rows="4" placeholder="Tu mensaje" required></textarea>
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
